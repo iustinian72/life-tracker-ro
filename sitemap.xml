@@ -1,2 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://ro.lifetracker.dev/</loc></url><url><loc>https://ro.lifetracker.dev/android/</loc></url><url><loc>https://ro.lifetracker.dev/studio/</loc></url><url><loc>https://ro.lifetracker.dev/how/</loc></url><url><loc>https://ro.lifetracker.dev/story/</loc></url><url><loc>https://ro.lifetracker.dev/contact/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://ro.lifetracker.dev/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://lifetracker.dev/"/><xhtml:link rel="alternate" hreflang="ro" href="https://ro.lifetracker.dev/"/></url>
+<url><loc>https://ro.lifetracker.dev/android/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://lifetracker.dev/android/"/><xhtml:link rel="alternate" hreflang="ro" href="https://ro.lifetracker.dev/android/"/></url>
+<url><loc>https://ro.lifetracker.dev/studio/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://lifetracker.dev/studio/"/><xhtml:link rel="alternate" hreflang="ro" href="https://ro.lifetracker.dev/studio/"/></url>
+<url><loc>https://ro.lifetracker.dev/how/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://lifetracker.dev/how/"/><xhtml:link rel="alternate" hreflang="ro" href="https://ro.lifetracker.dev/how/"/></url>
+<url><loc>https://ro.lifetracker.dev/story/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://lifetracker.dev/story/"/><xhtml:link rel="alternate" hreflang="ro" href="https://ro.lifetracker.dev/story/"/></url>
+<url><loc>https://ro.lifetracker.dev/contact/</loc><lastmod>2026-12-30</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://lifetracker.dev/contact/"/><xhtml:link rel="alternate" hreflang="ro" href="https://ro.lifetracker.dev/contact/"/></url>
+</urlset>
