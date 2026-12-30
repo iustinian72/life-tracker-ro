@@ -2,7 +2,7 @@
 :root{--bg:#191828;--bg2:#23203A;--panel:#23212E;--sunk:#151420;--ink:#F3F2FA;--dim:#AEABC4;--line:#3A3750;--accent:#8482DC;--accent2:#B57FD8;--on:#fff;
 --fin:#7F9ABF;--health:#8A8CE6;--nutr:#45A898;--prod:#5A94E8;--mood:#E8628F;--screen:#D0923A;--habit:#C07BDC;
 --good:#37B95A;--bad:#FF6F61;--r:24px;--side:clamp(20px,4.6vw,84px);--type:"Segoe UI Variable Display","Segoe UI Variable","Segoe UI",Roboto,system-ui,-apple-system,sans-serif;color-scheme:dark}
-*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.55 var(--type);overflow-x:hidden;transition:background .5s,color .5s}
 body::before{content:"";position:fixed;inset:-10vh -10vw;z-index:-1;background:radial-gradient(60vw 60vh at 82% 12%,color-mix(in srgb,var(--accent) 24%,transparent),transparent 70%),radial-gradient(56vw 60vh at 4% 88%,color-mix(in srgb,var(--accent2) 17%,transparent),transparent 70%)}
 h1,h2,h3,p,ul,ol{margin:0}button,input{font:inherit;color:inherit}canvas,svg{display:block}a{color:inherit}
@@ -21,9 +21,12 @@ p{text-wrap:pretty;max-width:60ch}.dim{color:var(--dim)}.lead{font-size:clamp(1.
 .btn.main{background:linear-gradient(100deg,var(--accent),var(--accent2));color:var(--on);box-shadow:none}.btn:hover{filter:brightness(1.12)}.btn:active{transform:scale(.96)}.btn.small{min-height:42px;padding:0 18px;font-size:1rem}.btn:disabled{opacity:.45;cursor:default;filter:none}
 .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .swatches{display:flex;gap:7px}.swatches button{width:26px;height:26px;border-radius:50%;border:0;padding:0;cursor:pointer;background:linear-gradient(135deg,var(--a) 50%,var(--b) 50%);box-shadow:0 0 0 2px var(--bg),0 0 0 3px var(--line)}.swatches button[aria-pressed=true]{box-shadow:0 0 0 2px var(--bg),0 0 0 5px var(--ink)}
+.swap{display:inline-flex;align-items:center;gap:9px;min-height:42px;padding:0 18px;border-radius:99px;background:oklch(.9 .17 96);color:oklch(.255 .055 303);font-weight:700;text-decoration:none;white-space:nowrap}.swap i{font-style:normal;transition:transform .2s}.swap:hover i{transform:translateX(4px)}
 .bar nav{display:flex;gap:4px;align-items:center}.bar nav a{padding:10px 14px;border-radius:99px;text-decoration:none;font-weight:600;color:var(--dim);white-space:nowrap}.bar nav a:hover{color:var(--ink);background:var(--panel)}.bar nav a[aria-current]{color:var(--ink);background:var(--panel)}
 .spin .swatches{justify-content:center;gap:10px;margin-top:10px}.spin .swatches button{width:30px;height:30px}
-@media(max-width:860px){.bar{flex-wrap:wrap;position:relative}.bar nav{order:3;width:100%;gap:0 20px;flex-wrap:wrap}.bar nav a{padding:9px 0;font-size:clamp(.86rem,4vw,1rem);background:none!important}.bar nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:7px;text-decoration-color:var(--accent2)}.swatches button{width:34px;height:34px}}
+@media(max-width:1180px){.swap .wide{display:none}.bar nav a{padding:10px 9px}}
+@media(max-width:480px){.bar:has(.swap) .brand{font-size:0;gap:0}}
+@media(max-width:1080px){html{scroll-padding-top:64px}.bar{flex-wrap:wrap;gap:4px 12px;padding-block:10px 6px}.bar nav{order:3;width:calc(100% + var(--side));margin-right:calc(var(--side)*-1);padding-right:var(--side);gap:0 20px;overflow-x:auto;scrollbar-width:none;-webkit-mask:linear-gradient(90deg,#000 86%,transparent);mask:linear-gradient(90deg,#000 86%,transparent)}.bar nav a{padding:9px 0;font-size:clamp(.86rem,4vw,1rem);background:none!important}.bar nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:7px;text-decoration-color:var(--accent2)}.swatches button{width:34px;height:34px}}
 
 /* what matters: a marker behind the words, or a line under them */
 mark{color:inherit;background:linear-gradient(100deg,color-mix(in srgb,var(--accent) 78%,transparent),color-mix(in srgb,var(--accent2) 78%,transparent)) 0 90%/100% .38em no-repeat;padding:0 .08em;margin:0 -.08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}

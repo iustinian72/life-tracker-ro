@@ -1,8 +1,15 @@
 'use strict';
+(()=>{const q=s=>document.querySelector(s),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,pc=q('#pc'),ph=q('#ph'),tabs=q('#tabs');let at=-1;
+const src=v=>[`img/s-${v.s}.webp`,`img/p-${v.p}.webp`],load=v=>Promise.all(src(v).map(s=>{const i=new Image();i.src=s;return i.decode().catch(()=>{})}));
+/** One topic, on both screens at once. The pictures change only once both are ready. */
+async function show(n){if(n===at)return;at=n;const v=VIEWS[n];[...tabs.children].forEach((b,i)=>b.setAttribute('aria-pressed',i===n));await load(v);if(at!==n)return;[pc.src,ph.src]=src(v);pc.alt=`Studio: ${v.S}`;ph.alt=`Android: ${v.P}`;q('#pcSay').textContent=v.S;q('#phSay').textContent=v.P;if(!calm&&ready){pc.animate([{opacity:.25},{opacity:1}],{duration:260,easing:'ease-out'});ph.animate([{opacity:.25,translate:'0 16px'},{opacity:1,translate:'0 0'}],{duration:340,easing:'cubic-bezier(.2,.8,.2,1)'})}}
+let ready=false;VIEWS.forEach((v,i)=>{const b=document.createElement('button');b.type='button';b.textContent=v.n;b.onclick=()=>show(i);b.onpointerenter=()=>load(v);tabs.append(b)});show(0).then(()=>ready=true)})();
+
+// ---------- how was today: what you tap joins a made-up year ----------
 const de=n=>n%100===0||n%100>19?'de ':'';
 (()=>{const q=s=>document.querySelector(s),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,cl=(v,a,b)=>Math.min(b,Math.max(a,v)),avg=a=>a.reduce((x,y)=>x+y,0)/a.length,TAU=Math.PI*2,N=364;
 let s=77;const r=()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296},bell=()=>Math.sqrt(-2*Math.log(1-r()))*Math.cos(TAU*r());
-const PICK={sleep:[5,6.5,8,9],mood:[4,6,8,9],steps:[3000,7000,10000,13000],screen:[1,3,5,7]},NEAR={sleep:.5,mood:.75,steps:1500,screen:.75},WITH={sleep:'mood',mood:'steps',steps:'mood',screen:'sleep'},HUE={sleep:'#8A8CE6',mood:'#E8628F',steps:'#45A898',screen:'#E0A040'};
+const PICK={sleep:[5,6.5,8,9],mood:[4,6,8,9],steps:[3000,7000,10000,13000],screen:[1,3,5,7]},NEAR={sleep:.5,mood:.75,steps:1500,screen:.75},WITH={sleep:'mood',mood:'steps',steps:'mood',screen:'sleep'},HUE={sleep:'#8D80F2',mood:'#8D80F2',steps:'#8D80F2',screen:'#8D80F2'};
 const score=d=>{const p=[cl(100-Math.abs(d.sleep-8)*22,5,100),cl(d.steps/95,5,100),cl(d.mood*11.5,5,100),cl(122-d.screen*12,8,100)];return .8*avg(p)+.2*Math.min(...p)};
 const Y=Array.from({length:N},(_,i)=>{const w=i%7>4?1:0,season=Math.sin(i/N*TAU-1),screen=cl(3.9+w*.7-season*.5+bell()*1.6,.4,9.5),sleep=cl(7.2+w*.5-.24*(screen-3.9)+bell()*.95,4,10.3),steps=cl(8200+season*1300+w*600+bell()*3000,500,21000),mood=cl(6.4+.5*(sleep-7.2)+.00019*(steps-8200)+bell()*1.05,1,10),d={sleep,steps,mood,screen};d.v=score(d);return d});
 const f={mood:v=>v.toLocaleString(L.loc,{minimumFractionDigits:1,maximumFractionDigits:1}),steps:v=>(Math.round(v/100)*100).toLocaleString(L.loc,{useGrouping:true}),sleep:v=>{const m=Math.round(v*60);return Math.floor(m/60)+'\u00a0h\u00a0'+String(m%60).padStart(2,'0')}};
