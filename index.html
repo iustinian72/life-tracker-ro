@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#191828">
-<title>Life Tracker: află ce îți face zilele bune</title>
+<title>Life Tracker: află ce îți face zilele mai bune</title>
 <meta name="description" content="O aplicație gratuită pentru Android și Windows care arată ce au în comun zilele tale bune. Fără cont, fără reclame, iar zilele tale rămân la tine.">
 <link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="logo.svg"><link rel="apple-touch-icon" href="logo-square.png">
 <meta property="og:type" content="website"><meta property="og:url" content="https://ro.lifetracker.dev/"><meta property="og:title" content="Life Tracker"><meta property="og:description" content="Vezi ce au în comun zilele tale bune. Gratuit, pentru Android și Windows."><meta property="og:image" content="https://lifetracker.dev/banner.png"><meta name="twitter:card" content="summary_large_image">
@@ -22,8 +22,8 @@
 <main id="top">
 <div class="hero" data-bark="wheel">
   <div class="intro">
-    <h1>Află ce îți face zilele bune</h1>
-    <p class="lead">Fiecare zi pe care o notezi devine o rază de lumină. Un an întreg de raze arată ce au în comun zilele tale bune.</p>
+    <h1>Află ce îți face zilele mai bune</h1>
+    <p class="lead">Îți notezi ziua în cam un minut: cum ai dormit, ce ai mâncat, cât ai cheltuit, cum te‑ai simțit. După câteva săptămâni, aplicația îți arată ce au în comun zilele tale bune.</p>
     <div class="row"><a class="btn main" id="best" href="https://github.com/iustinian72/life-tracker">Descarcă pentru Android</a><a class="btn" id="other" href="https://github.com/iustinian72/life-tracker-studio">Descarcă pentru Windows</a></div>
   </div>
   <div class="spin">
@@ -31,11 +31,11 @@
     <div class="core"><b class="num" id="score">0</b><span>Scorul vieții</span></div></div>
     <div class="swatches" id="themes" role="group" aria-label="Culorile paginii, luate din aplicație"></div>
   </div>
-  <div class="story"><p class="day" id="when"></p><p class="tale" id="tale" aria-live="polite"></p><div class="row"><button class="btn small" id="go" type="button">Învârte anul</button><span class="dim">sau prinde roata cu mâna. Anul e inventat</span></div></div>
+  <div class="story"><p class="day" id="when"></p><p class="tale" id="tale" aria-live="polite"></p><div class="row"><button class="btn small" id="go" type="button">Învârte roata</button><span class="dim">Fiecare linie e o zi dintr‑un an de exemplu. Cu cât e mai lungă, cu atât ziua a fost mai bună</span></div></div>
 </div>
 
 <section data-bark="time">
-  <div class="head"><h2>Trage peste orice bucată din viața ta</h2><p class="lead dim">Asta e linia timpului din Life Tracker Studio, cu același an. Trage peste câteva zile și totul se calculează din nou, doar pentru ele.</p></div>
+  <div class="head"><h2>Alege câteva zile și vezi ce a fost diferit</h2><p class="lead dim">Trage cu mouse‑ul sau cu degetul peste grafic. Vezi imediat cât ai dormit, cât ai învățat și cât ai cheltuit în zilele acelea, față de media ta. Așa arată în Life Tracker Studio, aplicația pentru Windows.</p></div>
   <div class="pane time">
     <div class="lanes"><canvas id="lanes" tabindex="0" role="img" aria-label="Linia timpului cu șapte rânduri: scorul vieții, somn, studiu, stare, timp pe ecran, obiceiuri și bani. Trage ca să alegi zile sau folosește butoanele de alături."></canvas>
       <div class="under"><div class="tabs" id="zoom" role="group" aria-label="Cât vezi din an"><button data-n="31" aria-pressed="false">Lună</button><button data-n="92" aria-pressed="true">Trimestru</button><button data-n="365" aria-pressed="false">An</button></div><canvas id="mini" aria-hidden="true"></canvas></div></div>
@@ -45,55 +45,55 @@
 
 <section class="links" data-bark="links">
   <svg id="ring" viewBox="0 0 700 640" role="group" aria-label="Un cerc cu zece lucruri. Liniile le leagă pe cele care merg împreună."></svg>
-  <div class="txt"><h2>Vezi ce merge împreună</h2><p class="dim">Fiecare linie leagă două lucruri care cresc sau scad în aceleași zile. Atinge un nume ca să-i vezi doar liniile, sau o linie ca să vezi toate zilele din spatele ei.</p>
-    <label class="slide"><span>Ascunde legăturile sub <b class="num" id="cutSay">0,25</b></span><input type="range" id="cut" min="0.1" max="0.6" step="0.05" value="0.25"></label>
+  <div class="txt"><h2>Vezi ce legături există între obiceiurile tale</h2><p class="dim">O linie între două lucruri înseamnă că se schimbă de obicei în aceleași zile. De exemplu, când dormi mai mult, ești și mai productiv. Apasă pe un nume ca să‑i vezi doar legăturile sau pe o linie ca să vezi toate zilele.</p>
+    <label class="slide"><span>Arată doar legăturile mai puternice de <b class="num" id="cutSay">0,25</b></span><input type="range" id="cut" min="0.1" max="0.6" step="0.05" value="0.25"></label>
     <h3 id="linkName"></h3><p id="linkSay" aria-live="polite"></p><canvas id="dots" role="img" aria-label="Fiecare zi din an, ca un punct"></canvas></div>
 </section>
 
 <section class="lab" data-bark="lab">
-  <div class="head"><h2>Împreună nu înseamnă dovadă. Testează</h2><p class="lead dim">În Laborator, hazardul alege în ce zile faci ceva, iar răspunsul rămâne sigilat până la final. Apoi norocul are o mie de încercări să facă la fel. Aici fiecare rulare iese altfel, ca în viață.</p></div>
+  <div class="head"><h2>Chiar te ajută sau doar ți se pare?</h2><p class="lead dim">Poate dormi mai bine când lași telefonul în altă cameră. Sau poate e doar o coincidență. Aplicația te ajută să afli: încerci schimbarea în unele zile, în altele nu, iar la final compari rezultatele. Alege un exemplu și pornește testul.</p></div>
   <div class="tabs" id="ideas" role="group" aria-label="Ce testezi"></div>
   <div class="bench"><div class="dial"><svg id="dial" viewBox="0 0 400 400" aria-hidden="true"></svg><div><b id="dialSay"></b><small id="dialSub"></small></div></div><div class="result" id="result" aria-live="polite"></div></div>
 </section>
 
 <section class="money" data-bark="money">
-  <div class="txt"><h2>Îți permiți? Întreabă următoarele cinci săptămâni</h2><p class="dim">Aplicația știe câți bani ai, ce facturi vin și când intră salariul. Trage de preț și vezi ce face cu restul lunii.</p>
+  <div class="txt"><h2>Îți permiți să cumperi asta?</h2><p class="dim">Aplicația ține cont de banii pe care îi ai, de facturile care urmează și de ziua de salariu. Mută prețul și vezi dacă îți ajung banii până atunci.</p>
     <output class="price num" id="price" for="cost"></output><input type="range" id="cost" min="0" max="900" step="5" value="180" aria-label="Prețul lucrului pe care îl vrei"><p id="answer" aria-live="polite"></p></div>
   <canvas id="cash" role="img" aria-label="Soldul așteptat în următoarele 35 de zile"></canvas>
 </section>
 
 <section class="moon" data-bark="moon">
   <canvas id="sky" aria-hidden="true"></canvas>
-  <div class="head"><div><h2>Un obiectiv, dus până la Lună</h2><p class="lead dim" style="margin-top:20px">Moonshot face dintr-o schimbare mare o misiune. Acesta e Zbor de noapte, pentru cine își vrea somnul înapoi. Alege un pas și ține-te de el. Unele drumuri le închid pe altele.</p></div><div><div class="far num" id="far">0%</div><p class="dim" id="farSay" aria-live="polite">din drumul spre Lună</p></div></div>
+  <div class="head"><div><h2>Un obiectiv mare, împărțit în pași mici</h2><p class="lead dim" style="margin-top:20px">În Moonshot, o schimbare grea devine o călătorie spre Lună. Exemplul de aici e pentru cine vrea să doarmă mai bine. Alegi un pas, te ții de el câteva nopți, iar racheta înaintează. Uneori ai două drumuri și trebuie să alegi unul.</p></div><div><div class="far num" id="far">0%</div><p class="dim" id="farSay" aria-live="polite">din drumul spre Lună</p></div></div>
   <div class="flight"><div class="tree" id="tree"></div><div class="brief" id="brief"></div></div>
 </section>
 
 <section class="who" data-bark="who">
-  <div class="head"><h2>Cincizeci și cinci de fețe. Una ești tu</h2><p class="lead dim">Alege o față pentru profil. Restul îl aleg zilele tale: fiecare lună primește un nume, ca Savantul, Bufnița de noapte sau Hoinarul.</p></div>
+  <div class="head"><h2>Alege‑ți personajul</h2><p class="lead dim">Ai 55 de personaje pentru profilul tău. În plus, la fiecare lună primești un titlu, după cum ți‑au fost zilele: Savantul dacă ai învățat mult, de exemplu, sau Bufnița de noapte dacă te‑ai culcat târziu.</p></div>
   <div class="city"><canvas id="scene" width="400" height="90" aria-hidden="true"></canvas><canvas id="face" width="37" height="37" aria-hidden="true"></canvas><div><b id="who"></b><span id="whoSay"></span></div></div>
   <div class="cast" id="cast"></div>
 </section>
 
 <section class="pocket" data-bark="week">
-  <div class="head"><h2>O propoziție e o zi întreagă</h2><p class="lead dim">Scrie-o sau dicteaz-o tastaturii. Aplicația o înțelege fără internet, iar harta săptămânii se așază din nou: fiecare parte a vieții e o linie, iar cea mai bună merge deasupra.</p></div>
+  <div class="head"><h2>Îți notezi ziua într‑o singură propoziție</h2><p class="lead dim">Scrii ca într‑un mesaj, iar aplicația completează totul în locul tău, chiar și fără internet. Încearcă mai jos. Graficul îți arată apoi ce a mers cel mai bine în fiecare zi: linia de sus e pe primul loc.</p></div>
   <label for="say">Cum a fost ziua ta?</label>
   <input id="say" class="say" autocomplete="off" spellcheck="false" placeholder="dormit 7, 35 prânz, sală o oră, stare 7">
   <div class="heard" id="heard" aria-live="polite"></div>
   <canvas id="week" role="img" aria-label="Ultimele șapte zile, ca șapte linii colorate care își schimbă locul"></canvas>
-  <p class="dim after">Pașii, somnul și timpul pe ecran se pot completa singure. Telefonul și PC-ul rămân la fel prin Wi-Fi-ul tău.</p>
+  <p class="dim after">Pașii, somnul și timpul petrecut pe telefon se pot completa automat. Dacă ai ambele aplicații, telefonul și calculatorul se sincronizează prin Wi‑Fi‑ul de acasă.</p>
 </section>
 
 <section class="get" id="get" data-bark="get">
-  <div class="last"><div class="txt"><h2>E gratuit și rămâne gratuit</h2>
-    <p>Life Tracker e aplicația pentru Android, iar Life Tracker Studio cea pentru Windows. În amândouă îți notezi zilele și vezi ce merge împreună, iar fiecare merge și fără cealaltă.</p>
-    <ul class="free"><li style="--k:var(--prod)"><b>Nimic de cumpărat</b><span class="dim">Toate funcțiile sunt în ea, din prima zi.</span></li><li style="--k:var(--mood)"><b>Fără cont și fără server</b><span class="dim">Zilele tale rămân pe dispozitivele tale. Dacă vrei, o copie de siguranță ajunge în Google Drive-ul tău. De la versiunea următoare, Life Tracker Studio se poate conecta acolo cu Google. Cere o singură permisiune: să vadă și să schimbe copia pe care o face chiar el. <a href="https://lifetracker.dev/privacy/#studio">Mai multe, în engleză</a></span></li><li style="--k:var(--nutr)"><b>Română și engleză</b><span class="dim">Inclusiv glumele.</span></li></ul>
+  <div class="last"><div class="txt"><h2>Este gratuit și așa rămâne</h2>
+    <p>Life Tracker este aplicația pentru Android, iar Life Tracker Studio este cea pentru Windows. Poți folosi doar una dintre ele sau pe amândouă.</p>
+    <ul class="free"><li style="--k:var(--prod)"><b>Nu plătești nimic</b><span class="dim">Ai toate funcțiile din prima zi, fără reclame și fără abonament.</span></li><li style="--k:var(--mood)"><b>Datele rămân la tine</b><span class="dim">Nu îți faci cont, iar ce notezi rămâne pe telefonul și pe calculatorul tău. Dacă vrei, poți salva o copie în Google Drive‑ul tău. Din versiunea următoare, Life Tracker Studio se va putea conecta direct la contul tău Google și va avea acces doar la fișierul pe care îl creează el. <a href="https://lifetracker.dev/privacy/#studio">Detalii, în engleză</a></span></li><li style="--k:var(--nutr)"><b>Română și engleză</b><span class="dim">Inclusiv glumele.</span></li></ul>
     <div class="row"><a class="btn main" href="https://github.com/iustinian72/life-tracker">Descarcă pentru Android</a><a class="btn" href="https://github.com/iustinian72/life-tracker-studio">Descarcă pentru Windows</a></div>
-    <p class="dim">Pentru Android 8 sau mai nou și Windows 11 pe 64 de biți. Telefonul sau PC-ul poate arăta un avertisment, pentru că aplicațiile nu vin încă dintr-un magazin. Life Tracker e pentru autocunoaștere. Nu e un instrument medical sau financiar.</p></div>
+    <p class="dim">Pentru Android 8 sau mai nou și Windows 11 pe 64 de biți. La instalare poți primi un avertisment, pentru că aplicațiile nu sunt încă în Google Play sau în Microsoft Store. Life Tracker te ajută să te cunoști mai bine. Nu înlocuiește un medic sau un consultant financiar.</p></div>
   <img class="shot" src="studio.webp" width="1600" height="904" loading="lazy" alt="Life Tracker Studio cu date de exemplu, în engleză: anul ca o roată, concluzia zilei și săptămâna în inele"></div>
 </section>
 </main>
 <footer><span>Făcut de un elev, împreună cu Claude</span><a href="https://github.com/iustinian72/life-tracker">Codul aplicației Android</a><a href="https://github.com/iustinian72/life-tracker-studio">Codul aplicației Windows</a><a href="https://lifetracker.dev/privacy/">Confidențialitate (în engleză)</a></footer>
 <button id="tsar" aria-label="Tsar, ogarul borzoi. Apasă ca să-l auzi sau aruncă-l"><canvas width="48" height="29"></canvas></button><div id="bark" role="status"></div>
-<script src="sprites.js?v=4a67ac38"></script><script src="words-ro.js?v=fbd3b0b8"></script><script src="app.js?v=9fdad34a"></script>
+<script src="sprites.js?v=4a67ac38"></script><script src="words-ro.js?v=c1ad5787"></script><script src="app.js?v=9fdad34a"></script>
 </body>
 </html>
