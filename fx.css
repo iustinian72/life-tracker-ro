@@ -1,0 +1,31 @@
+/* Motion for every page. fx.js switches it on; without it, or with animations turned off, the pages stand still and complete. */
+@media(prefers-reduced-motion:no-preference){
+@view-transition{navigation:auto}
+.fx .fx-wait{opacity:0}
+.fx-bar{position:fixed;left:0;top:0;right:0;height:3px;z-index:30;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,#5746D9,#B57FD8,#FFD93B);pointer-events:none}
+.fx-sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.fx-word{display:inline-block}
+/* buttons: a light runs over them, and they answer a press */
+.btn.main,.pill,.big,.load,.swap,.go2,.go3{position:relative;overflow:hidden}
+.btn.main::after,.pill::after,.big::after,.load::after,.swap::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 38%,rgb(255 255 255/38%) 50%,transparent 62%);transform:translateX(-110%);pointer-events:none}
+.btn.main:hover::after,.pill:hover::after,.big:hover::after,.load:hover::after,.swap:hover::after{transform:translateX(110%);transition:transform .65s ease-out}
+.fx-ring{position:absolute;border-radius:50%;background:rgb(255 255 255/42%);pointer-events:none;translate:-50% -50%}
+.fx-bit{position:fixed;left:0;top:0;z-index:40;pointer-events:none;border-radius:3px}
+.fx-paw{position:fixed;z-index:8;width:15px;height:13px;pointer-events:none;color:var(--ink);opacity:0}
+.fx-tilt{transform-style:preserve-3d;transition:transform .25s ease-out}
+/* the shared page: a year turns slowly behind the screens, two soft lights drift */
+.hero{position:relative}.fx-back{position:absolute;inset:0 0 -160px;z-index:-1;overflow:hidden;pointer-events:none;-webkit-mask:linear-gradient(#000 74%,transparent);mask:linear-gradient(#000 74%,transparent)}.fx-year{position:absolute;width:min(74vw,1050px);aspect-ratio:1;right:-9vw;top:43%;translate:0 -50%;opacity:.5;animation:fx-turn 150s linear infinite;pointer-events:none}
+.fx-light{position:absolute;width:46vw;aspect-ratio:1;border-radius:50%;pointer-events:none;background:radial-gradient(closest-side,rgb(133 118 255/30%),transparent);animation:fx-drift 19s ease-in-out infinite alternate}.fx-light+.fx-light{left:-14vw;bottom:-20vw;animation-duration:27s;animation-direction:alternate-reverse;background:radial-gradient(closest-side,rgb(181 127 216/24%),transparent)}
+@keyframes fx-turn{to{rotate:360deg}}@keyframes fx-drift{from{translate:-6vw -3vw}to{translate:9vw 7vw}}
+.stage .phone{animation:fx-float 7s ease-in-out infinite}@keyframes fx-float{50%{translate:0 -12px}}
+/* the Android page: small things in the air */
+.fx-air{position:absolute;z-index:-1;pointer-events:none;color:var(--main);opacity:.3;animation:fx-air var(--t) ease-in-out infinite alternate}.fx-air svg{width:100%;height:100%;stroke-width:1.6}@keyframes fx-air{from{transform:translateY(0) rotate(-12deg)}to{transform:translateY(-46px) rotate(16deg)}}
+.cards .box,.safe .box{transition:rotate .3s cubic-bezier(.3,1.8,.5,1),scale .3s}.cards article:hover .box,.safe:hover .box{rotate:-9deg;scale:1.1}
+.fan img{animation:fx-float 6s ease-in-out infinite}.fan img:nth-child(1){animation-delay:-2s}.fan img:nth-child(2){animation-delay:-4s}
+/* Studio and the pages about it: light follows the pointer */
+.fx-glow{position:fixed;left:-260px;top:-260px;width:520px;height:520px;border-radius:50%;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,color-mix(in srgb,var(--accent2) 26%,transparent),transparent);will-change:transform}
+.better tbody tr{transition:background .25s,translate .25s}.better tbody tr:hover{background:color-mix(in srgb,var(--accent) 13%,transparent);translate:8px 0}
+.free li,.open li{transition:translate .25s}.free li:hover,.open li:hover{translate:8px 0}.docs li{transition:padding .25s}.docs li:hover{padding-left:12px}
+.years::before{transform-origin:top;scale:1 var(--fx-line,1)}.steps>li::before{transition:scale .4s cubic-bezier(.3,1.7,.5,1)}.steps>li:hover::before{scale:1.08}
+}
+@media print{.fx .fx-wait{opacity:1}}
