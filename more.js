@@ -1,0 +1,5 @@
+'use strict';
+(()=>{const RO=document.documentElement.lang==='ro',all=s=>[...document.querySelectorAll(s)],tabs=all('.tabs2 button');
+const show=k=>{tabs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));all('.rel').forEach(r=>r.classList.toggle('none',k!=='all'&&r.dataset.a!==k));all('.day').forEach(d=>d.classList.toggle('none',!d.querySelector('.rel:not(.none)')))};tabs.forEach(b=>b.onclick=()=>show(b.dataset.k));
+const open=()=>{const e=location.hash&&document.getElementById(location.hash.slice(1));if(e&&e.matches('.rel')){show('all');e.open=true;e.scrollIntoView()}};addEventListener('hashchange',open);open();
+const box=document.getElementById('plan');if(box){const mixed=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a},make=()=>{const p=[1,2,3].flatMap(()=>mixed([1,1,0,0])).concat(mixed([1,0]));box.replaceChildren(...p.map((v,i)=>{const e=document.createElement('i'),b=document.createElement('b');b.textContent=v?RO?'cu':'with':RO?'fără':'without';e.append((RO?'Ziua ':'Day ')+(i+1),b);if(v)e.className='on';return e}))};document.getElementById('mix').onclick=make;make()}})();
