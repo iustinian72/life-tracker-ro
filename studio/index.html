@@ -9,7 +9,7 @@
 <meta name="description" content="Preia controlul asupra vieții tale. Aplicație gratuită pentru Windows, în română: obiceiuri, somn, stare și bani pe un singur grafic, cu analize complete.">
 <link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="../logo.svg"><link rel="apple-touch-icon" href="../logo-square.png">
 <meta property="og:type" content="website"><meta property="og:url" content="https://ro.lifetracker.dev/studio/"><meta property="og:title" content="Life Tracker Studio"><meta property="og:description" content="Preia controlul asupra vieții tale. Gratuit, pentru Windows."><meta property="og:image" content="https://lifetracker.dev/banner.png"><meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../style.css?v=d8cff0ff">
+<link rel="stylesheet" href="../style.css?v=0e00e73f">
 <meta property="og:site_name" content="Life Tracker"><meta property="og:locale" content="ro_RO"><meta property="og:image:width" content="1024"><meta property="og:image:height" content="500"><meta property="og:image:alt" content="Life Tracker"><meta name="robots" content="index,follow,max-image-preview:large"><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "Life Tracker Studio", "url": "https://ro.lifetracker.dev/studio/", "operatingSystem": "Windows 11, Linux", "applicationCategory": "LifestyleApplication", "description": "Aplicație gratuită pentru Windows și Linux cu toate zilele tale pe un singur grafic, legături între obiceiuri, bugete și experimente.", "inLanguage": ["en", "ro"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "downloadUrl": "https://github.com/iustinian72/life-tracker-studio/releases/latest", "screenshot": "https://ro.lifetracker.dev/img/s-today.webp", "author": {"@type": "Person", "name": "Iustinian Stefanescu", "url": "https://lifetracker.dev/contact/", "sameAs": ["https://www.youtube.com/@Iustinian-72", "https://github.com/iustinian72"]}}]}</script><link rel="stylesheet" href="../qol.css?v=7cab8868"><link rel="stylesheet" href="../fx.css?v=5d2bd9b9"></head>
 <body>
 <a class="skip" href="#get">Sari la descărcare</a>
@@ -25,6 +25,7 @@
     <h1>Preia <mark>controlul</mark> asupra vieții tale</h1>
     <p class="lead">Life Tracker Studio este versiunea mai mare și mai detaliată a aplicației de pe telefon. E pentru cei care vor mai mult decât un scor: <u>toate analizele</u>, pe un singur ecran.</p>
     <div class="row"><a class="btn main" href="https://github.com/iustinian72/life-tracker-studio">Descarcă Studio, gratuit</a><a class="btn" href="#better">Vezi ce are în plus</a></div>
+    <p class="dim promise">Gratuit. Fără cont. Pentru Windows 11 și Linux.</p>
   </div>
   <div class="spin">
     <div class="wheelbox"><canvas id="wheel" tabindex="0" role="slider" aria-label="Un an inventat, ca o roată. Fiecare rază e o zi. O întorci cu săgețile sau o învârți cu tasta spațiu" aria-valuemin="1" aria-valuemax="365" aria-valuenow="365"></canvas>
@@ -49,7 +50,7 @@
   <p class="fair"><a href="../features/">Vezi fiecare funcție, în detaliu</a></p>
 </section>
 
-<section data-bark="time">
+<section id="time" data-bark="time">
   <div class="head"><h2>Toată viața ta pe <mark>un singur grafic</mark></h2><p class="lead dim">Selectează câteva zile cu mouse-⁠ul sau cu degetul. Vezi imediat <u>ce a fost diferit</u>: cât ai dormit, cât ai învățat și cât ai cheltuit, față de media ta.</p></div>
   <div class="pane time">
     <div class="lanes"><canvas id="lanes" tabindex="0" role="img" aria-label="Linia timpului cu șapte rânduri: scorul vieții, somn, studiu, stare, timp pe ecran, obiceiuri și bani. Trage ca să alegi zile sau folosește butoanele de alături."></canvas>
@@ -58,20 +59,20 @@
   </div>
 </section>
 
-<section class="links" data-bark="links">
+<section class="links" id="links" data-bark="links">
   <svg id="ring" viewBox="0 0 700 640" role="group" aria-label="Un cerc cu zece lucruri. Liniile le leagă pe cele care merg împreună."></svg>
   <div class="txt"><h2>Vezi ce legături există <mark>între obiceiurile tale</mark></h2><p class="dim">O linie între două lucruri înseamnă că se schimbă de obicei în aceleași zile. De exemplu, când dormi mai mult, <u>te și concentrezi mai bine</u>. Apasă pe un nume ca să-⁠i vezi doar legăturile sau pe o linie ca să vezi toate zilele.</p>
     <label class="slide"><span>Arată doar legăturile mai puternice de <b class="num" id="cutSay">0,25</b></span><input type="range" id="cut" min="0.1" max="0.6" step="0.05" value="0.25"></label>
     <h3 id="linkName"></h3><p id="linkSay" aria-live="polite"></p><canvas id="dots" role="img" aria-label="Fiecare zi din an, ca un punct"></canvas></div>
 </section>
 
-<section class="lab" data-bark="lab">
+<section class="lab" id="lab" data-bark="lab">
   <div class="head"><h2>Chiar te ajută sau <mark>doar ți se pare</mark>?</h2><p class="lead dim">Poate dormi mai bine când lași telefonul în altă cameră. Sau poate e doar o coincidență. Aplicația te ajută să afli: încerci schimbarea în unele zile, în altele nu, iar la final <u>compari rezultatele</u>. Alege un exemplu și pornește testul.</p></div>
   <div class="tabs" id="ideas" role="group" aria-label="Ce testezi"></div>
   <div class="bench"><div class="dial"><svg id="dial" viewBox="0 0 400 400" aria-hidden="true"></svg><div><b id="dialSay"></b><small id="dialSub"></small></div></div><div class="result" id="result" aria-live="polite"></div></div>
 </section>
 
-<section class="money" data-bark="money">
+<section class="money" id="money" data-bark="money">
   <div class="txt"><h2><mark>Îți permiți</mark> să cumperi asta?</h2><p class="dim">Aplicația ține cont de banii pe care îi ai, de facturile care urmează și de ziua de salariu. Mută prețul și vezi dacă <u>îți ajung banii</u> până atunci.</p>
     <output class="price num" id="price" for="cost"></output><input type="range" id="cost" min="0" max="900" step="5" value="180" aria-label="Prețul lucrului pe care îl vrei"><p id="answer" aria-live="polite"></p></div>
   <canvas id="cash" role="img" aria-label="Soldul așteptat în următoarele 35 de zile"></canvas>
@@ -107,8 +108,8 @@
   <img class="shot" src="../studio.webp" width="1600" height="904" loading="lazy" alt="Life Tracker Studio cu date de exemplu, în engleză: anul ca o roată, concluzia zilei și săptămâna în inele"></div>
 </section>
 </main>
-<footer><span>Făcut de un elev, împreună cu Claude</span><a href="https://github.com/iustinian72/life-tracker">Codul aplicației Android</a><a href="https://github.com/iustinian72/life-tracker-studio">Codul aplicației Windows</a><a href="https://www.youtube.com/@Iustinian-72">YouTube</a><a href="https://lifetracker.dev/privacy/">Confidențialitate (în engleză)</a></footer>
+<nav class="fcols" aria-label="Toate paginile"><div><b>Aplicații</b><a href="../android/">Android</a><a href="../studio/">Studio</a><a href="../features/">Funcții</a><a href="../#get">Descarcă</a></div><div><b>Află mai multe</b><a href="../how/">Cum funcționează</a><a href="../story/">Povestea și documentele</a><a href="https://www.youtube.com/@Iustinian-72">YouTube</a><a href="https://lifetracker.dev/privacy/">Confidențialitate</a></div><div><b>Implică-⁠te</b><a href="../contact/">Scrie-⁠mi</a><a href="https://github.com/iustinian72/life-tracker/issues">Raportează o problemă</a><a href="https://github.com/iustinian72/life-tracker">Codul Android</a><a href="https://github.com/iustinian72/life-tracker-studio">Codul Studio</a></div></nav><footer><span>Făcut de un elev, împreună cu Claude</span></footer>
 <button id="tsar" aria-label="Tsar, ogarul borzoi. Apasă ca să-l auzi sau aruncă-l"><canvas width="48" height="29"></canvas></button><div id="bark" role="status"></div>
 <script src="../sprites.js?v=4a67ac38"></script><script src="../words-ro.js?v=c1ad5787"></script><script src="../app.js?v=0da30ef7"></script>
-<script src="../qol.js?v=fa8fbe49" defer></script><script src="../fx.js?v=6aa22b00" defer></script></body>
+<script src="../qol.js?v=5d4209a1" defer></script><script src="../fx.js?v=5b222725" defer></script></body>
 </html>
