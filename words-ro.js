@@ -4,7 +4,7 @@ const DE=n=>{const r=Math.abs(Math.round(n))%100;return Math.abs(n)>=20&&(r===0|
 const W={loc:'ro',
 months:['ianuarie','februarie','martie','aprilie','mai','iunie','iulie','august','septembrie','octombrie','noiembrie','decembrie'],mon3:['ian','feb','mar','apr','mai','iun','iul','aug','sep','oct','nov','dec'],days:['Duminică','Luni','Marți','Miercuri','Joi','Vineri','Sâmbătă'],day3:['Dum','Lun','Mar','Mie','Joi','Vin','Sâm'],
 span:(p,q,r,s,a,b)=>q===s?`${p} – ${r} ${a}`:`${p} ${W.mon3[q]} – ${r} ${W.mon3[s]}`,nDays:n=>`, ${n} ${DE(n)}zile`,
-themes:['Noapte','Lagună','Jar','Marea adâncă','Auroră','Lemn de trandafir','Sorbet','Matcha'],
+themes:['Noapte','Lagună','Jar','Marea adâncă','Auroră','Lemn de trandafir'],
 places:['Sesiunea de iarnă','Excursia la munte','Fără telefon după ora 22','O răceală'],
 m:{life:'Scorul vieții',sleep:'Somn',study:'Studiu',mood:'Stare',screen:'Timp pe ecran',habits:'Obiceiuri',spent:'Cheltuit',steps:'Pași',focus:'Productivitate',people:'Oameni',water:'Apă'},
 cats:['Bani','Corp','Mâncare','Concentrare','Stare','Ecran','Obiceiuri'],lei:v=>`${v} ${DE(NR(v))}lei`,of6:v=>v+' din 6',

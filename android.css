@@ -1,7 +1,7 @@
 /* The Android page, designed by Andrei Pana. */
 :root{--paper:oklch(.982 .018 88);--ink:oklch(.255 .055 303);--card:oklch(.998 .004 88);--main:oklch(.48 .235 295);--on:oklch(.985 .01 88);--muted:oklch(.49 .045 303);--night:oklch(.255 .055 303);--nightmut:oklch(.87 .025 303);--line:oklch(.255 .055 303/16%);--edge:oklch(.255 .055 303);--press:oklch(.33 .17 295);--text:var(--main);
 --sun:oklch(.9 .17 96);--lilac:oklch(.87 .09 305);--mint:oklch(.9 .11 155);--peach:oklch(.9 .085 55);--coral:oklch(.73 .18 32);--sky:oklch(.86 .09 240);--dark:oklch(.255 .055 303);--cream:oklch(.985 .01 88);
---h:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--b:"DM Sans","Segoe UI",system-ui,sans-serif;color-scheme:light}
+--h:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--b:"DM Sans","Segoe UI",system-ui,sans-serif;color-scheme:dark}
 .dark{--paper:oklch(.2 .045 303);--ink:oklch(.96 .015 88);--card:oklch(.27 .055 303);--main:oklch(.55 .22 295);--muted:oklch(.8 .03 303);--night:oklch(.155 .04 303);--line:oklch(.96 .015 88/18%);--edge:oklch(.1 .03 303);--press:oklch(.4 .17 295);--text:oklch(.8 .12 300);color-scheme:dark}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:56px;-webkit-text-size-adjust:100%}body{margin:0;background:var(--paper);color:var(--ink);font:400 1.0625rem/1.6 var(--b);overflow-x:clip}
 h1,h2,h3,p,ul,figure{margin:0;padding:0}ul{list-style:none}a{color:inherit}svg{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}img{display:block;width:100%;height:auto}

@@ -1,5 +1,5 @@
 /* The shared page: quiet around the pictures. One background, one ink, one violet. */
-:root{--bg:#F3F2F8;--ink:#191828;--dim:#5B586F;--line:#D9D6E6;--violet:#5746D9;--deep:#3F31A8;--h:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--b:"DM Sans","Segoe UI",system-ui,sans-serif;color-scheme:light}
+:root{--bg:#F3F2F8;--ink:#191828;--dim:#5B586F;--line:#D9D6E6;--violet:#5746D9;--deep:#3F31A8;--h:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--b:"DM Sans","Segoe UI",system-ui,sans-serif;color-scheme:dark}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.55 var(--b);overflow-x:clip}
 h1,h2,p,ul,figure{margin:0;padding:0}ul{list-style:none}a{color:inherit}img{display:block;height:auto}
 .shell{width:min(1320px,100% - clamp(40px,7vw,120px));margin-inline:auto}

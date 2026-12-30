@@ -26,3 +26,5 @@ main{position:relative}.sc{position:absolute;z-index:-1;pointer-events:none;will
 [data-p=android] .safe,[data-p=android] .end{--text:#FF7A50}[data-p=android] .end{background:linear-gradient(#070B14 30%,rgb(7 11 20/35%) 70%,rgb(7 11 20/70%)),url(img/hero-earth.webp?v=2b49efe9) 50% 0/max(150%,900px) auto no-repeat,#070B14;background-position:0 0,50% calc(100% + 190px),0 0}[data-p=android] .end::before,[data-p=android] .end::after{display:none}[data-p=android] .safe li svg,[data-p=android] .steps svg,[data-p=android] .micro svg{color:#35D9A0}
 .sub main{overflow-x:clip}
 #bark a{display:inline-block;margin-left:10px;padding:2px 13px;border-radius:99px;background:#FF6A3D;color:#1B0A03;font-weight:700;text-decoration:none}#bark.ad{max-width:min(360px,82vw)}#bark.ad.on{pointer-events:auto}
+/* nothing light is left: the old charts are shown as negatives, and what is chosen is orange */
+img[src*="files/doc-"]{filter:invert(.94) hue-rotate(180deg);background:#fff!important;border:0}.tabs button[aria-pressed=true],.tabs2 button[aria-pressed=true]{background:#FF6A3D;color:#1B0A03}html,body{color-scheme:dark}
