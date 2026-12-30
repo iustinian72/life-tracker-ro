@@ -182,6 +182,5 @@ P.y=F0;const d=home()-P.x;if(t<rest){place();return wake()}if(Math.abs(d)>3){con
 addEventListener('scroll',wake,{passive:true});addEventListener('resize',wake);if(!calm)setInterval(()=>{if(!live2&&!P.held&&pose.startsWith('sit')&&!document.hidden){sprite('sitblink');setTimeout(()=>pose==='sitblink'&&sprite('sit'),170)}},3700);P.x=home();P.y=innerHeight;sprite('sit');wake();
 
 // ---------- start ----------
-if(!/Android/i.test(navigator.userAgent)&&/Windows/i.test(navigator.userAgent)){const a=$('#best'),b=$('#other'),h=a.href,t=a.textContent;a.href=b.href;a.textContent=b.textContent;b.href=h;b.textContent=t}
 dress(0);pick(link);reset();pay();drawTree();
 if(calm){say.value=DEMO;hear(DEMO)}else new IntersectionObserver((l,o)=>{if(!l[0].isIntersecting)return;o.disconnect();let i=0;setTimeout(function type(){if(!auto)return;say.value=DEMO.slice(0,++i);hear(say.value);if(i<DEMO.length)setTimeout(type,DEMO[i-1]===','?360:46)},350)},{threshold:1}).observe(say);

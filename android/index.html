@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ro"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbf8ee"><title>Life Tracker — Află ce au în comun zilele tale bune</title><meta name="description" content="O aplicație gratuită pentru Android în care îți notezi ziua: somn, stare, obiceiuri și bani. Fără reclame și fără cont.">
+<link rel="canonical" href="https://ro.lifetracker.dev/android/"><link rel="alternate" hreflang="en" href="https://lifetracker.dev/android/"><link rel="alternate" hreflang="ro" href="https://ro.lifetracker.dev/android/"><link rel="alternate" hreflang="x-default" href="https://lifetracker.dev/android/"><link rel="icon" href="../favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="../logo.svg"><link rel="apple-touch-icon" href="../logo-square.png">
+<meta property="og:type" content="website"><meta property="og:url" content="https://ro.lifetracker.dev/android/"><meta property="og:title" content="Life Tracker — Află ce au în comun zilele tale bune"><meta property="og:description" content="O aplicație gratuită pentru Android în care îți notezi ziua: somn, stare, obiceiuri și bani. Fără reclame și fără cont."><meta property="og:image" content="https://lifetracker.dev/banner.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400..800&family=DM+Sans:wght@400..700&display=swap" media="print" onload="this.media='all'"><link rel="stylesheet" href="../android.css?v=a30bcdcd"></head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.9 5.6a2.4 2.4 0 0 0 1.5 1.5L21 12l-5.6 1.9a2.4 2.4 0 0 0-1.5 1.5L12 21l-1.9-5.6a2.4 2.4 0 0 0-1.5-1.5L3 12l5.6-1.9a2.4 2.4 0 0 0 1.5-1.5zM20 3v4m2-2h-4"/></symbol>
+<symbol id="i-ok" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.3 2.8 2.7L16 9.5"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6.4 6.4 0 0 0 9 9 9 9 0 1 1-9-9z"/></symbol>
+<symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M8 14.2s1.5 2 4 2 4-2 4-2M9 9.3h.01M15 9.3h.01"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20.5 4.6 13a5 5 0 0 1 7-7l.4.4.4-.4a5 5 0 0 1 7 7z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.5 20 6v6c0 5-3.4 8.2-8 9.5-4.6-1.3-8-4.5-8-9.5V6zM8.7 12l2.3 2.3 4.3-4.4"/></symbol>
+<symbol id="i-off" viewBox="0 0 24 24"><path d="M12 19.5h.01M8.5 16a5 5 0 0 1 7 0M5 12.5a10 10 0 0 1 5.2-2.7M19 12.5a10 10 0 0 0-2-1.5M2 9a15 15 0 0 1 4.2-2.6M22 9A15 15 0 0 0 10.7 5M3 3l18 18"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="3.5" y="10.5" width="17" height="11" rx="2.5"/><path d="M7 10.5V7a5 5 0 0 1 10 0v3.5M12 15v2"/></symbol>
+<symbol id="i-tap" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="m8 9 1.5 1.5L12 8M14.5 9.3H16M8 15.3 9.5 16.8 12 14.3M14.5 15.6H16"/></symbol>
+<symbol id="i-trend" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></symbol>
+<symbol id="i-lab" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6L4.6 18.2A2 2 0 0 0 6.3 21h11.4a2 2 0 0 0 1.7-2.8L14 9V3M7.5 15h9"/></symbol>
+<symbol id="i-food" viewBox="0 0 24 24"><path d="M7 3v18M4 3v5a3 3 0 0 0 6 0V3M17 21v-7h-2.5V7c0-2.5 1.2-4 2.5-4z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3 4.5v14c4 0 7 .5 9 2 2-1.5 5-2 9-2v-14c-4 0-7 .5-9 2zM12 6.5v14"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
+<symbol id="i-coin" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="3"/><path d="M3 10.5h18M16 15h1.5"/></symbol>
+</defs></svg>
+<a class="skip" href="#main">Sari la conținut</a>
+<div id="top" class="hero">
+<header class="shell nav"><a class="brand" href="#top">Life Tracker<i>.</i></a>
+<nav aria-label="Pagină"><a href="#features">Ce face</a><a href="#how-it-works">Cum funcționează</a><a href="#privacy">Confidențialitate</a><a href="https://github.com/iustinian72/life-tracker" target="_blank" rel="noopener">GitHub ↗</a><a href="https://lifetracker.dev/android/" lang="en" hreflang="en">English</a></nav>
+<a class="pill small" href="https://github.com/iustinian72/life-tracker" target="_blank" rel="noopener"><svg><use href="#i-down"/></svg>Descarcă</a></header>
+<main id="main" class="shell first">
+<div class="words">
+<p class="eyebrow rise"><svg><use href="#i-spark"/></svg>Un minut pe zi. Zile mai bune.</p>
+<h1 class="rise">Află ce au în comun <span class="hl">zilele bune</span>.</h1>
+<p class="lead rise">Somn, stare, obiceiuri, bani. Le notezi pe toate într-⁠un loc, vezi ce legătură au între ele și afli ce funcționează pentru tine.</p>
+<p class="acts rise"><a class="pill" href="https://github.com/iustinian72/life-tracker" target="_blank" rel="noopener"><svg><use href="#i-down"/></svg>Descarcă pentru Android</a><a class="more" href="#how-it-works">Vezi cum arată <span>→</span></a></p>
+<p class="micro rise"><svg><use href="#i-ok"/></svg>Gratuit. Fără reclame. Fără cont.</p>
+</div>
+<div class="show rise"><figure class="card"><figcaption><b>Zilele tale, în culori</b><span>Făcută pentru tine</span></figcaption><img src="../img/daily.webp" width="1284" height="670" alt="Patru ecrane din aplicație, cu date de exemplu: prima pagină, notarea zilei, tendințele și profilul"></figure>
+<b class="sticker">Gratuit!</b>
+<span class="float f1"><svg><use href="#i-moon"/></svg>Somn</span><span class="float f2"><svg><use href="#i-smile"/></svg>Stare</span><span class="float f3"><svg><use href="#i-heart"/></svg>Obiceiuri</span></div>
+</main></div>
+
+<ul class="trust shell"><li><svg><use href="#i-shield"/></svg>Datele rămân la tine</li><li><svg><use href="#i-off"/></svg>Merge fără internet</li><li><svg><use href="#i-heart"/></svg>Făcută pentru viața reală</li><li><svg><use href="#i-spark"/></svg>Totul e gratuit</li></ul>
+
+<section id="features" class="shell">
+<p class="label">LUCRURI MICI, IMAGINE DE ANSAMBLU</p>
+<h2>Viața ta nu e doar un număr. Dar lucrurile se leagă între ele.</h2>
+<p class="lead">Un minut sau două în fiecare seară. Cu fiecare zi, te înțelegi puțin mai bine.</p>
+<ul class="cloud"><li><svg><use href="#i-moon"/></svg>Somn</li><li><svg><use href="#i-food"/></svg>Alimentație</li><li><svg><use href="#i-book"/></svg>Productivitate</li><li><svg><use href="#i-smile"/></svg>Stare</li><li><svg><use href="#i-phone"/></svg>Timp pe ecran</li><li><svg><use href="#i-heart"/></svg>Obiceiuri</li><li><svg><use href="#i-coin"/></svg>Bani</li></ul>
+<div class="cards">
+<article class="sun"><i class="box"><svg><use href="#i-tap"/></svg></i><p>Notezi repede</p><h3>O zi întreagă, din câteva apăsări.</h3><p>Notezi ce e important pentru tine și lași restul gol. Aplicația se adaptează la viața ta, nu invers.</p></article>
+<article class="lilac"><i class="box"><svg><use href="#i-trend"/></svg></i><p>Tendințele tale</p><h3>Descoperi ce ți se potrivește.</h3><p>Te simți mai bine când dormi mai mult? Răspunsul e în zilele tale. Aplicația le compară, ca să nu mai ghicești.</p></article>
+<article class="mint"><i class="box"><svg><use href="#i-lab"/></svg></i><p>Experimente mici</p><h3>Încerci o schimbare și vezi ce iese.</h3><p>Alegi o schimbare mică și o încerci două săptămâni. La final, aplicația îți arată dacă a contat pentru tine.</p></article>
+</div></section>
+
+<section id="how-it-works" class="tale"><div class="shell">
+<p class="label">NOTEZI PUȚIN. TRĂIEȘTI MAI MULT.</p><h2>Începi cu puțin și observi mai mult.</h2>
+<p class="lead">Nu trebuie să fii o persoană organizată, sportivă sau bună la matematică. E destul să vrei să te cunoști mai bine.</p>
+<div class="reel"><div class="steps">
+<article class="on"><b class="n">01</b><p class="eye">Începi de unde ești</p><h3>O potrivești cu viața ta.</h3><p>Alegi două sau trei categorii, îți pui obiective realiste și oprești tot ce nu îți trebuie. Poți aduce și zilele notate în alte aplicații.</p><p class="tick"><svg><use href="#i-check"/></svg>Categoriile tale, obiectivele tale, ritmul tău.</p></article>
+<article><b class="n">02</b><p class="eye">Un moment pentru tine</p><h3>Păstrezi zilele importante.</h3><p>Scrii o propoziție despre ziua de azi sau o scrisoare pe care o vei deschide peste câteva luni. Dacă ai sărit o zi, nu-⁠i nimic. Revii când poți.</p><p class="tick"><svg><use href="#i-check"/></svg>Nu trebuie să fie perfect.</p></article>
+<article><b class="n">03</b><p class="eye">Încerci și înveți</p><h3>Faci un mic experiment.</h3><p>Ai mai multă energie după o plimbare? Dormi mai bine dacă lași telefonul seara? Încearcă două săptămâni și uită-⁠te la rezultat.</p><p class="tick"><svg><use href="#i-check"/></svg>Afli ceva despre tine, fără să te judece nimeni.</p></article>
+</div><div class="stick"><div class="visual"><p class="count"><b id="count">01 / 03</b><i><i id="fill"></i></i></p><div class="stack">
+<div class="pan lilac on"><img src="../img/first-month.webp" width="1284" height="670" loading="lazy" alt="Ecranele pentru o încercare nouă, importul zilelor vechi, concentrare și mementouri"></div>
+<div class="pan peach"><img src="../img/journal.webp" width="1284" height="670" loading="lazy" alt="Jurnalul, scrisorile către tine, recordurile și zilele la rând"></div>
+<div class="pan mint"><img src="../img/lab-phone.webp" width="1800" height="653" loading="lazy" alt="Laboratorul cu un rezultat și timpul petrecut în fiecare aplicație"></div>
+</div></div></div></div></div></section>
+
+<section id="privacy" class="shell"><div class="safe"><div><i class="box big"><svg><use href="#i-lock"/></svg></i><p class="label">VIAȚA TA. DATELE TALE.</p><h2>Ce e personal rămâne personal.</h2><p>Fără cont, fără reclame, fără statistici despre tine. Ce notezi rămâne pe telefonul tău. Nici eu nu pot vedea.</p><a class="more" href="https://github.com/iustinian72/life-tracker/blob/main/PRIVACY.md" target="_blank" rel="noopener">Citește politica de confidențialitate (în engleză) <span>↗</span></a></div>
+<ul><li><svg><use href="#i-ok"/></svg><p><b>Calcule pe telefon</b>Totul se calculează chiar pe telefonul tău.</p></li><li><svg><use href="#i-ok"/></svg><p><b>Permisiuni opționale</b>Aplicația folosește doar ce pornești tu.</p></li><li><svg><use href="#i-ok"/></svg><p><b>Tu decizi unde salvezi</b>Copia de siguranță ajunge doar unde o pui tu.</p></li></ul></div></section>
+
+<section class="shell ask"><div><p class="label">POATE TE ÎNTREBI</p><h2>Întrebări bune.</h2><p class="lead">Tot ce e bine să știi înainte să începi.</p></div><div class="faq">
+<details><summary>Chiar e gratuită?</summary><p>Da, complet. Nu ai nimic de cumpărat, nu există abonament și nici reclame.</p></details>
+<details><summary>Unde ajung datele mele?</summary><p>Nicăieri, dacă nu le trimiți chiar tu. Zilele se salvează pe telefon. Copia de siguranță ajunge doar unde alegi, iar sincronizarea cu PC-⁠ul pornește abia după ce le conectezi.</p></details>
+<details><summary>Cum o instalez?</summary><p>Ai nevoie de Android 8.0 sau mai nou. Deschide <a href="https://github.com/iustinian72/life-tracker/releases/latest" target="_blank" rel="noopener">ultima versiune de pe GitHub</a>, descarcă fișierul .apk și deschide-⁠l. Android te va întreba dacă browserul poate instala aplicații, pentru că aceasta nu e încă în Google Play. Lângă fișier, GitHub arată un cod SHA-256 cu care poți verifica dacă e cel corect.</p></details>
+<details><summary>Trebuie să notez totul?</summary><p>Nu. Două sau trei lucruri sunt de ajuns. Poți opri categorii întregi și poți lăsa câmpuri goale.</p></details>
+<details><summary>Când pot începe?</summary><p>Zilele se numără de la 1 ianuarie 2027. Până atunci o poți instala, îți poți pune obiective și te poți uita prin ea cu date de exemplu.</p></details>
+<details><summary>O pot folosi și pe calculator?</summary><p>Da. <a href="../studio/">Life Tracker Studio</a> este aplicația gratuită pentru Windows. Merge și singură, sau se sincronizează cu telefonul prin Wi-⁠Fi-⁠ul de acasă.</p></details>
+</div></section>
+
+<section class="shell"><div class="end"><p class="label">PUȚIN MAI MULT TIMP PENTRU TINE.</p><h2>Următoarea zi bună începe cu un minut de atenție.</h2><p>Gratuit, pentru Android 8.0 sau mai nou · în română și engleză</p><a class="pill" href="https://github.com/iustinian72/life-tracker" target="_blank" rel="noopener"><svg><use href="#i-down"/></svg>Descarcă Life Tracker</a><small>Zilele se numără de la 1 ianuarie 2027. Până atunci, explorează cu date de exemplu.</small></div></section>
+
+<footer class="shell"><div class="f"><p><a class="brand" href="#top">Life Tracker<i>.</i></a><span>Un proiect personal, făcut din curiozitate.</span></p><nav aria-label="Linkuri"><a href="https://github.com/iustinian72/life-tracker" target="_blank" rel="noopener">GitHub ↗</a><a href="https://github.com/iustinian72/life-tracker-studio" target="_blank" rel="noopener">Aplicația pentru Windows ↗</a><a href="https://github.com/iustinian72/life-tracker/blob/main/PRIVACY.md" target="_blank" rel="noopener">Confidențialitate ↗</a></nav></div>
+<div class="f thin"><nav aria-label="Acest site"><a href="../">Ambele aplicații</a><a href="../studio/">Studio</a><a href="../how/">Cum funcționează</a><a href="../story/">Povestea</a><a href="../contact/">Contact</a><a href="https://lifetracker.dev/android/" lang="en" hreflang="en">English</a></nav><button id="dark" type="button" aria-pressed="false">Culori închise</button></div>
+<div class="f thin"><span>© 2026 Iustinian Stefanescu</span><span>Designul paginii: <b>Andrei Pana</b></span><span>Pentru autocunoaștere. Nu înlocuiește sfatul medicului.</span></div></footer>
+<script src="../android.js?v=1a9d37b8"></script>
+</body></html>
