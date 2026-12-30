@@ -1,7 +1,7 @@
 /* Colours come from the apps' own themes. app.js swaps them. */
-:root{--bg:#191828;--bg2:#23203A;--panel:#23212E;--sunk:#151420;--ink:#F3F2FA;--dim:#AEABC4;--line:#3A3750;--accent:#8482DC;--accent2:#B57FD8;--on:#fff;
+:root{--bg:#05070C;--bg2:#0A1222;--panel:#0D121C;--sunk:#090D15;--ink:#F3F5FA;--dim:#A9B2C2;--line:#232B3A;--accent:#FF6A3D;--accent2:#FF9A5C;--on:#1B0A03;
 --fin:#7F9ABF;--health:#8A8CE6;--nutr:#45A898;--prod:#5A94E8;--mood:#E8628F;--screen:#D0923A;--habit:#C07BDC;
---good:#37B95A;--bad:#FF6F61;--r:24px;--side:clamp(20px,4.6vw,84px);--type:"Segoe UI Variable Display","Segoe UI Variable","Segoe UI",Roboto,system-ui,-apple-system,sans-serif;color-scheme:dark}
+--good:#37B95A;--bad:#FF6F61;--r:24px;--side:clamp(20px,4.6vw,84px);--type:"DM Sans","Segoe UI",system-ui,sans-serif;--head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;color-scheme:dark}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.55 var(--type);overflow-x:hidden;transition:background .5s,color .5s}
 body::before{content:"";position:fixed;inset:-10vh -10vw;z-index:-1;background:radial-gradient(60vw 60vh at 82% 12%,color-mix(in srgb,var(--accent) 24%,transparent),transparent 70%),radial-gradient(56vw 60vh at 4% 88%,color-mix(in srgb,var(--accent2) 17%,transparent),transparent 70%)}
